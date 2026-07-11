@@ -1,0 +1,6 @@
+{
+  "name": "KSP Modern ERP",
+  "description": "Sistem Informasi Koperasi Simpan Pinjam Modern dengan UI/UX ERP Profesional, Multi-Role (Admin, Bendahara, Anggota), Manajemen Transaksi, dan Visualisasi Data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
